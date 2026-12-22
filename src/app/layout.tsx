@@ -15,8 +15,9 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image" },
 };
 
-// Dark by default; a saved choice wins. Runs before paint so there is no flash.
-const themeScript = `try{var t=localStorage.getItem("theme");document.documentElement.dataset.theme=t==="light"?"light":"dark"}catch(e){document.documentElement.dataset.theme="dark"}`;
+// Always dark on a new visit, whatever the device's own light/dark setting. Light applies only after a
+// manual switch and only for that browser tab session. Runs before paint so there is no flash.
+const themeScript = `try{localStorage.removeItem("theme");var t=sessionStorage.getItem("theme");document.documentElement.dataset.theme=t==="light"?"light":"dark"}catch(e){document.documentElement.dataset.theme="dark"}`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

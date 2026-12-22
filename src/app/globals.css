@@ -203,6 +203,8 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 0}
 /* ---- Projects: featured cards, small cards, shared write-up window ---- */
 :root{--panel:#11131b}
 [data-theme=light]{--panel:#fff}
+:root{color-scheme:dark}
+[data-theme=light]{color-scheme:light}
 .cat-ai{--r:167,139,250}.cat-technical{--r:59,130,246}.cat-finance{--r:52,211,153}
 .fa{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .fc{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;background:var(--glass);overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}
