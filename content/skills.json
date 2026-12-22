@@ -1,0 +1,227 @@
+{
+  "aiModels": [
+    {
+      "name": "Claude",
+      "vendor": "Anthropic",
+      "icon": "claude",
+      "primary": true
+    },
+    {
+      "name": "GPT",
+      "vendor": "OpenAI",
+      "icon": "openai"
+    },
+    {
+      "name": "Gemini",
+      "vendor": "Google",
+      "icon": "gemini"
+    },
+    {
+      "name": "Llama",
+      "vendor": "Meta",
+      "icon": "llama"
+    }
+  ],
+  "aiTooling": [
+    {
+      "label": "Agentic workflows",
+      "tools": [
+        {
+          "name": "Claude Code",
+          "icon": "claude-code"
+        },
+        {
+          "name": "Custom sub-agents"
+        }
+      ]
+    },
+    {
+      "label": "AI platforms & adoption",
+      "tools": [
+        {
+          "name": "LLM evaluation"
+        },
+        {
+          "name": "AI workflow integration"
+        },
+        {
+          "name": "Team enablement"
+        }
+      ]
+    },
+    {
+      "label": "Currently exploring",
+      "tools": [
+        {
+          "name": "RAG pipelines",
+          "icon": "rag"
+        },
+        {
+          "name": "Vector databases",
+          "icon": "vector-db"
+        },
+        {
+          "name": "Embeddings",
+          "icon": "embeddings"
+        },
+        {
+          "name": "LangChain",
+          "icon": "langchain"
+        },
+        {
+          "name": "LangGraph",
+          "icon": "langgraph"
+        },
+        {
+          "name": "MCP",
+          "icon": "mcp"
+        },
+        {
+          "name": "Cursor",
+          "icon": "cursor"
+        },
+        {
+          "name": "GitHub Copilot",
+          "icon": "copilot"
+        }
+      ]
+    }
+  ],
+  "awsServiceCount": 27,
+  "awsServices": [
+    {
+      "label": "Compute",
+      "skills": [
+        "Lambda",
+        "EC2",
+        "Elastic Beanstalk",
+        "ECS",
+        "ECR",
+        "Lambda@Edge"
+      ]
+    },
+    {
+      "label": "API & auth",
+      "skills": [
+        "API Gateway",
+        "Cognito",
+        "IAM"
+      ]
+    },
+    {
+      "label": "Data",
+      "skills": [
+        "DynamoDB",
+        "S3",
+        "RDS"
+      ]
+    },
+    {
+      "label": "Messaging",
+      "skills": [
+        "SQS",
+        "SNS",
+        "EventBridge",
+        "SES"
+      ]
+    },
+    {
+      "label": "Orchestration & IaC",
+      "skills": [
+        "CDK",
+        "Step Functions",
+        "CloudFormation",
+        "SAM"
+      ]
+    },
+    {
+      "label": "Edge & ops",
+      "skills": [
+        "CloudFront",
+        "Route 53",
+        "CloudWatch",
+        "Amplify",
+        "ELB",
+        "CodeBuild"
+      ]
+    },
+    {
+      "label": "AI",
+      "skills": [
+        "Bedrock"
+      ]
+    }
+  ],
+  "engineering": {
+    "interface": {
+      "label": "Interface",
+      "skills": [
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "services": {
+      "label": "Services",
+      "skills": [
+        "Node",
+        "Spring Boot",
+        "Django",
+        "Flask",
+        "REST APIs",
+        "SOAP"
+      ]
+    },
+    "languages": {
+      "label": "Languages",
+      "skills": [
+        "Python",
+        "TypeScript",
+        "JavaScript",
+        "Java",
+        "C++",
+        "C#",
+        "Ruby",
+        "jBASE BASIC (jBC)"
+      ]
+    },
+    "tooling": {
+      "label": "Beyond AWS",
+      "skills": [
+        "Docker",
+        "GitHub Actions",
+        "GitHub",
+        "GitLab",
+        "Heroku"
+      ]
+    },
+    "delivery": {
+      "label": "DevOps & delivery",
+      "skills": [
+        "CI/CD pipelines",
+        "Infrastructure as Code",
+        "Blue/green deployments",
+        "Linear rollouts"
+      ]
+    },
+    "security": {
+      "label": "Identity & security",
+      "skills": [
+        "SAML 2.0 SSO",
+        "Azure AD federation",
+        "OAuth2",
+        "MFA",
+        "Tenant isolation"
+      ]
+    },
+    "data": {
+      "label": "Data & notebooks",
+      "skills": [
+        "PostgreSQL",
+        "MySQL",
+        "jBASE (MultiValue)",
+        "Jupyter Notebook"
+      ]
+    }
+  }
+}

@@ -1,0 +1,71 @@
+[
+    {
+        "company": "Uniware Group",
+        "positions": [
+            {
+                "title": "Software Engineer – Uniware Managed Services",
+                "period": "September 2025 – Present",
+                "location": "Sydney, NSW, Australia",
+                "summary": "Own the cloud platform behind the Paperless WMS web portal, which brings a legacy warehouse management system, previously reachable only through green-screen terminals and a .NET desktop client behind VPNs and DMZs, to secure, internet-facing portals on AWS. Architect, provision, and operate 40+ single-tenant, network-isolated customer environments across production and UAT, covering hosting, infrastructure as code, CI/CD, and authentication. Lead the design and architecture of UniTools, a commercially launched multi-tenant SaaS platform for uptime, certificate, and cloud printing management, built with one other engineer using agentic development workflows. Drive AI adoption within the company, evaluating LLMs and introducing agentic workflows and integrations.",
+                "highlights": [
+                    "Designed and built the AWS hosting and delivery platform for the Paperless WMS web portal, replacing VPN-bound green-screen and .NET desktop access for hundreds of warehouse users and moving nearly all migrated customers off green-screen access",
+                    "Built a repeatable, templated deployment model with AWS CDK and CloudFormation, provisioning each customer's isolated environment from a shared IaC template and cutting customer onboarding from weeks to days",
+                    "Designed and architected UniTools (unitools.com.au), a serverless, subscription-based SaaS product providing uptime and API monitoring from 19 global regions, TLS certificate expiry monitoring, and cloud printing through a cross-platform on-premises agent",
+                    "Run agentic development workflows with Claude Code and AWS Bedrock, orchestrating custom sub-agents across design, plan review, feature development, testing, code review, and production release",
+                    "Federate portal authentication with customer Azure AD tenants over SAML 2.0 SSO, layered with MFA and OAuth2",
+                    "Engineer CI/CD pipelines with blue/green and linear deployment strategies matched to each system's criticality, designed to limit downtime, release risk, and rollback time",
+                    "Delivered UniTools incident management with multi-region failure confirmation and email and voice-call alerting, plus a public API with webhooks for print job integration; now live and onboarding customers",
+                    "Drive AI adoption across the company, evaluating LLMs including Claude, GPT, and Gemini, exploring new agentic workflows and integrations, and building Claude knowledge across teams"
+                ]
+            },
+            {
+                "title": "Software Engineer – Paperless Warehousing",
+                "period": "January 2024 – August 2025",
+                "location": "Sydney, NSW, Australia",
+                "summary": "Developed core application features and resolved production defects in the Paperless WMS, an enterprise warehouse management system used by 60+ customers, from 3PL providers to cold storage, FMCG, food and beverage, and pharmaceutical operations. Worked in jBASE BASIC (jBC) on a jBASE MultiValue database across the shared core product and customer-specific versions of the application.",
+                "highlights": [
+                    "Delivered customer-requested developments on customer-specific versions of the WMS, tailoring functionality to each customer's process flows, warehouse operations, and business requirements",
+                    "Diagnosed production defects and merged the fixes back into the shared core application for all customers",
+                    "Built and maintained features in jBASE BASIC (jBC) across end-to-end warehouse processes, from receiving and putaway through picking and despatch"
+                ]
+            },
+            {
+                "title": "Development Support Analyst – Paperless Warehousing",
+                "period": "February 2023 – December 2023 (Part Time)",
+                "location": "Melbourne, VIC, Australia",
+                "summary": "Delivered new releases of the SOAP integration layer while maintaining backward compatibility with legacy versions. Served as a technical point of contact for clients, triaging production issues and shipping fixes to core application functionality.",
+                "highlights": [
+                    "Released new versions of the SOAP interface without breaking customers still running legacy versions",
+                    "Triaged and resolved production defects in core WMS functionality",
+                    "Advised clients directly as a technical point of contact for support and integration questions"
+                ]
+            },
+            {
+                "title": "Software Development Intern – Uniware Pty Ltd",
+                "period": "January 2022 – February 2023",
+                "location": "Melbourne, VIC, Australia",
+                "summary": "Contributed to Paperless Warehousing's integration layer as part of the development team. Implemented and supported SOAP integrations used across customer sites, including a Python-based SOAP service interoperable with the legacy Perl system. Built a Django-based API testing tool to streamline validation of new feature releases.",
+                "highlights": [
+                    "Implemented and supported SOAP integrations used across customer sites",
+                    "Built a Python SOAP service interoperable with a legacy Perl-based system",
+                    "Developed a Django API testing tool to validate new releases before rollout"
+                ]
+            }
+        ]
+    },
+    {
+        "company": "Coding Ninjas",
+        "positions": [
+            {
+                "title": "Teaching Assistant",
+                "period": "December 2020 – April 2021",
+                "location": "Delhi, India",
+                "summary": "Resolved 300+ student doubts monthly on data structures and algorithms and evaluated course projects.",
+                "highlights": [
+                    "Resolved 300+ student doubts monthly on data structures and algorithms",
+                    "Evaluated course projects"
+                ]
+            }
+        ]
+    }
+]

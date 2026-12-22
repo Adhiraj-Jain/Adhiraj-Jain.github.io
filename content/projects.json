@@ -1,0 +1,401 @@
+[
+  {
+    "slug": "rmit-chatgpt-ai-capstone",
+    "title": "RMIT ChatGPT AI Capstone",
+    "category": "ai",
+    "featured": true,
+    "date": "November 2023",
+    "summary": [
+      "Software used to analyse and identify the best-performing paid search ads in targeted countries, helping RMIT test and optimise ad copy by learning which versions perform best.",
+      "Scope expanded to web-scraping ads from universities around the globe to identify the key elements of high-performing ads.",
+      "Note: due to NDA agreements, the codebase cannot be shared."
+    ],
+    "aim": "Increase paid-search click-through rate (CTR) by 10%.",
+    "details": [
+      "Used to analyse and identify the best-performing paid search ads in targeted countries.",
+      "Helped RMIT test and optimise ad copy by analysing which versions of an ad perform best and adjusting accordingly.",
+      "Project scope was expanded to web-scrape ads from universities around the globe to identify key elements in high-performing ads.",
+      "Note: due to NDA agreements, the GitHub repository/codebase cannot be shared."
+    ],
+    "tech": [
+      "Python",
+      "Flask",
+      "React",
+      "JavaScript",
+      "AWS Elastic Beanstalk",
+      "GitHub"
+    ],
+    "image": "/images/projects/rmit-chatgpt-ai-capstone.webp",
+    "links": {}
+  },
+  {
+    "slug": "ml-whistle-detection-robocup",
+    "title": "ML Whistle Detection — RoboCup SPL 2023",
+    "category": "ai",
+    "featured": true,
+    "date": "December 2023",
+    "summary": [
+      "Machine-learning whistle detection built for the RedbackBots (RMIT University) competing at RoboCup SPL 2023 in Bordeaux, France — enabling autonomous Nao robots to recognise referee whistles in noisy match environments.",
+      "Also contributed to the robots' in-game behaviours as part of the team's software stack."
+    ],
+    "aim": "Reliably detect referee whistles in real time under real-world competition noise.",
+    "details": [
+      "Machine-learning whistle detection built for the RedbackBots (RMIT University) competing at RoboCup SPL 2023 in Bordeaux, France — enabling autonomous Nao robots to recognise referee whistles in noisy match environments.",
+      "Also contributed to the robots' in-game behaviours as part of the team's software stack."
+    ],
+    "tech": [
+      "Python",
+      "Machine Learning",
+      "Audio Processing",
+      "Nao Robots"
+    ],
+    "image": "/images/projects/ml-whistle-detection-robocup.webp",
+    "links": {}
+  },
+  {
+    "slug": "device-life-expectancy-ml",
+    "title": "Device Life Expectancy using Machine Learning",
+    "category": "ai",
+    "featured": true,
+    "date": "April 2023",
+    "summary": [
+      "Image-classification project in the biotech realm: using machine learning to discern cancerous cells from non-cancerous ones (Task 1) and categorise cells into distinct types (Task 2).",
+      "Employed neural networks — Multilayer Perceptron (MLP) and Convolutional Neural Network (CNN) architectures. Task 1 targeted loss < 0.2 with ≥ 90% ROC AUC; Task 2 targeted loss < 0.3 with ≥ 80% F1 on unseen data.",
+      "The best Task 1 model showed promising performance suitable for real-world deployment with slight enhancements; the Task 2 model identified as needing substantial refinement before practical implementation."
+    ],
+    "aim": "Develop a machine-learning system that classifies histopathology images of cancerous cells.",
+    "details": [
+      "Image-classification project in the biotech realm: the primary objective was to leverage machine learning to discern cancerous cells from non-cancerous ones (Task 1) and categorise cells into distinct types (Task 2).",
+      "Employed neural network models — Multilayer Perceptron (MLP) and Convolutional Neural Network (CNN) architectures. Task 1 aimed for a model with loss < 0.2 and ≥ 90% ROC, while Task 2 targeted loss < 0.3 and ≥ 80% F1 score on unseen data. Metrics used for evaluation included loss values and Area Under the Curve (AUC) of the ROC.",
+      "Model_3 excelled in Task 1, showing promising performance despite minor goal deviations, suggesting real-world deployment with slight enhancements. Task 2's Model_5, however, needs substantial refinement before practical implementation.",
+      "This project parallels studies by Korsuk Sirinukunwattana and Shan E Ahmed Raza, albeit using different metrics and additional techniques for better model generalisation."
+    ],
+    "tech": [
+      "Python",
+      "TensorFlow",
+      "Keras",
+      "Jupyter Notebook"
+    ],
+    "image": "/images/projects/device-life-expectancy-ml.webp",
+    "links": {
+      "github": "https://github.com/Adhiraj-Jain/Life-Expecting-of-a-device-using-Machine-Learning"
+    }
+  },
+  {
+    "slug": "pac-man",
+    "title": "Pac-Man AI",
+    "category": "technical",
+    "featured": false,
+    "date": "November 2023",
+    "summary": [
+      "Applied informed state-space search (A*, UCS) and multi-agent search (minimax, expectimax) algorithms.",
+      "Used reinforcement learning — MDPs, value iteration, Q-learning — and probabilistic inference techniques."
+    ],
+    "aim": "Apply an array of AI techniques to play Pac-Man using foundational AI concepts.",
+    "details": [
+      "Used informed state-space search such as A* and UCS, and multi-agent search such as minimax and expectimax algorithms.",
+      "Also used reinforcement learning — MDPs, value iteration, Q-learning — and probabilistic inference techniques."
+    ],
+    "tech": [
+      "Python"
+    ],
+    "image": "/images/projects/pac-man.webp",
+    "links": {
+      "github": "https://github.com/Adhiraj-Jain/pac-man"
+    }
+  },
+  {
+    "slug": "ros-navigation-and-search",
+    "title": "ROS Navigation & Search Challenge",
+    "category": "technical",
+    "featured": false,
+    "date": "April 2023",
+    "summary": [
+      "Inspired by autonomous robotics for Urban Search and Rescue (USAR) and the RoboCup Rescue Robot League: after a disaster, an autonomous robot explores an unknown environment — such as a partially collapsed building — and locates trapped victims, building a map with victim locations for first responders.",
+      "The ROSBot explores an unknown location, locates a series of pre-defined objects, places them on the map, and returns to its starting position while plotting its path — as fast and accurately as possible."
+    ],
+    "aim": "Build an autonomous robot that explores an unknown environment and locates victims of a disaster.",
+    "details": [
+      "Inspired by autonomous robotics for Urban Search and Rescue (USAR) and the RoboCup Rescue Robot League. In USAR, after a disaster occurs, an autonomous robot explores an unknown environment — such as a partially collapsed building — and locates trapped or unconscious victims. The robot builds a map as it explores, placing markers for victim locations that are given to first responders.",
+      "The ROSBot explores an unknown location, locates a series of pre-defined objects, places them on the map, and returns to its starting position while plotting the path it took — completing the challenge as fast and accurately as possible."
+    ],
+    "tech": [
+      "Python",
+      "ROS",
+      "ROSbot Pro 2.0",
+      "TheConstruct ROS Development Studio"
+    ],
+    "image": "/images/projects/ros-navigation-and-search.webp",
+    "links": {
+      "github": "https://github.com/Adhiraj-Jain/ROS_NAVIGATION_AND_SEARCH_CHALLENGE"
+    }
+  },
+  {
+    "slug": "bookeroo-ecommerce",
+    "title": "Bookeroo E-commerce Web App",
+    "category": "technical",
+    "featured": true,
+    "date": "October 2021",
+    "summary": [
+      "Full-stack web application providing online book selling and sharing services — Spring Boot backend, React frontend, communicating over RESTful APIs.",
+      "Built with test-driven development and agile methodologies. Integrated PayPal API payments for secure, faster checkouts, and CircleCI CI/CD to run tests and install dependencies before every deployment. Advanced UI patterns keep it user-friendly."
+    ],
+    "aim": "Build an e-commerce web application for books.",
+    "details": [
+      "Full-stack web application providing online book selling and sharing services, implemented with Spring Boot for the backend and React for the frontend, communicating over RESTful APIs.",
+      "Built using Test-Driven Development and agile methodologies. Integrated a PayPal API payment system for secure, faster checkouts.",
+      "Introduced CircleCI for CI/CD to run tests and install dependencies before every deployment, ensuring the application is tested at every stage of development. The platform uses advanced UI patterns to stay user-friendly."
+    ],
+    "tech": [
+      "Java",
+      "Spring Boot",
+      "React",
+      "JavaScript",
+      "AWS Amplify",
+      "AWS Elastic Beanstalk",
+      "CircleCI",
+      "Docker"
+    ],
+    "image": "/images/projects/bookeroo-ecommerce.webp",
+    "links": {
+      "github": "https://github.com/Adhiraj-Jain/Bookeroo-Ecommerce-Web-App"
+    }
+  },
+  {
+    "slug": "qwirkle-board-game",
+    "title": "Qwirkle: A Board Game",
+    "category": "technical",
+    "featured": false,
+    "date": "May 2021",
+    "summary": [
+      "Multi-player, text-based version of the board game Qwirkle, developed in C++ with extensive use of data structures and algorithms — pointers, linked lists, file handling — plus dynamic memory management for efficiency.",
+      "Test cases covering normal and edge-case scenarios were written before development, applying a range of software design and development strategies."
+    ],
+    "aim": "Implement a multi-player board game using object-oriented programming.",
+    "details": [
+      "Multi-player, text-based version of the board game Qwirkle, developed in C++ with extensive use of data structures and algorithms — pointers, linked lists, file handling — plus dynamic memory management for efficiency.",
+      "Test cases covering normal and edge-case scenarios were written before development, applying a range of software design and development strategies."
+    ],
+    "tech": [
+      "C++"
+    ],
+    "image": "/images/projects/qwirkle-board-game.webp",
+    "links": {
+      "github": "https://github.com/Adhiraj-Jain/Qwirkle-A-Board-Game"
+    }
+  },
+  {
+    "slug": "ecommerce-web-application",
+    "title": "E-commerce Web Application",
+    "category": "technical",
+    "featured": false,
+    "date": "May 2021",
+    "summary": [
+      "Full-stack web application developed with agile methodologies. Features include Twitter login and a newsletter subscription integrated with SendGrid.",
+      "Dynamically adjusts results by item popularity, filters, and sorting — everything you'd expect of an e-commerce storefront."
+    ],
+    "aim": "Develop high-level web development skills: task analysis, fast development, testing, and team collaboration.",
+    "details": [
+      "Full-stack web application developed using agile methodologies. Users can log in with a Twitter account, and a newsletter subscription is integrated using the SendGrid emailing system, which sends an email to the subscribed address.",
+      "As an e-commerce website, it also dynamically changes results based on item popularity, filters, and sorting."
+    ],
+    "tech": [
+      "Ruby",
+      "Ruby on Rails",
+      "AWS Cloud9",
+      "Heroku"
+    ],
+    "image": "/images/projects/ecommerce-web-application.webp",
+    "links": {
+      "github": "https://github.com/Adhiraj-Jain/Ecommerce-Web-Application"
+    }
+  },
+  {
+    "slug": "blackjack-card-game",
+    "title": "Black Jack: A Card Game",
+    "category": "technical",
+    "featured": false,
+    "date": "November 2020",
+    "summary": [
+      "Casino-style multi-player card game with a house, loosely based on Black Jack — for the gambler in a hurry who trusts luck alone.",
+      "GUI built with Java AWT/Swing following an MVC structure; the game engine makes extensive use of data structures and algorithms, including linked lists and random card extraction."
+    ],
+    "aim": "Build a Black Jack game engine and its AWT/Swing graphical user interface.",
+    "details": [
+      "Multi-player game with a house, loosely based on Black Jack — a casino-style card game for the gambler in a hurry who trusts luck alone without worrying about statistics.",
+      "The graphical user interface was developed using Java AWT/Swing and follows an MVC structure. The engine makes extensive use of data structures and algorithms, such as linked lists and random card extraction."
+    ],
+    "tech": [
+      "Java",
+      "AWT/Swing",
+      "Eclipse"
+    ],
+    "image": "/images/projects/blackjack-card-game.webp",
+    "links": {
+      "github": "https://github.com/Adhiraj-Jain/Black-Jack-Game"
+    }
+  },
+  {
+    "slug": "instagram-bot",
+    "title": "Instagram Bot",
+    "category": "technical",
+    "featured": false,
+    "date": "December 2019",
+    "summary": [
+      "Bot that extracts profile information — followers, posts, and more — searches the site, likes and comments on posts, views stories, finds top-follower profiles, and can follow/unfollow users. Includes mathematical analysis such as mean and median of scraped data."
+    ],
+    "aim": "Scrape and analyse data from the Instagram web app.",
+    "details": [
+      "The bot can extract information about a profile — including followers and posts — search over the website, like or comment on posts, and view a user's story. It can also find profiles with top followers and follow/unfollow a user. Mathematical operations such as mean and median are performed on the scraped data."
+    ],
+    "tech": [
+      "Python",
+      "Beautiful Soup",
+      "Selenium",
+      "NumPy",
+      "pandas"
+    ],
+    "image": "/images/projects/instagram-bot.webp",
+    "links": {
+      "github": "https://github.com/Adhiraj-Jain/Instagram-Bot"
+    }
+  },
+  {
+    "slug": "fitbuddy-fitness-app",
+    "title": "FitBuddy: A Fitness App Prototype",
+    "category": "technical",
+    "featured": false,
+    "date": "June 2020",
+    "summary": [
+      "Fitness application prototype with login, signup, homepage, filters, and search pages.",
+      "Applied a range of UI patterns to make the experience effective and interactive."
+    ],
+    "aim": "Prototype a fitness application that shows users which exercises to do and exactly how to do them.",
+    "details": [
+      "Fitness application prototype built as part of a course assignment, with pages including login, signup, homepage, filters, and search.",
+      "Various UI patterns were considered to make the application more effective and interactive for users."
+    ],
+    "tech": [
+      "Figma"
+    ],
+    "image": "/images/projects/fitbuddy-fitness-app.webp",
+    "links": {
+      "prototype": "https://www.figma.com/proto/wJqV2XQS7tCcjsBNr8K8Py/FInal-FitBuddy?%20node-%20id=1%3A5308&scaling=scale-down&node-id=1%3A5269"
+    },
+    "linkLabel": "Visit Prototype"
+  },
+  {
+    "slug": "woolworths-company-evaluation",
+    "title": "Woolworths Company Evaluation",
+    "category": "finance",
+    "featured": false,
+    "date": "November 2023",
+    "summary": [
+      "Comprehensive analysis and valuation using DDM, FCFE models, and comparative analysis techniques.",
+      "Applied diverse valuation methods — CAPM, DuPont analysis, relative valuation — to evaluate ROE and benchmark performance against industry peers.",
+      "Analysed historical financial performance, industry structure, and macroeconomic factors, resulting in a substantiated Buy/Sell/Hold rating."
+    ],
+    "aim": "Conduct a comprehensive valuation of Woolworths Group and formulate a data-driven investment recommendation.",
+    "details": [
+      "Conducted comprehensive analysis and valuation using DDM, FCFE models, and comparative analysis techniques to formulate the report.",
+      "Utilised diverse valuation methods such as CAPM, DuPont analysis, and relative valuation to evaluate ROE and compare the company's performance against industry peers.",
+      "Analysed historical financial performance, industry structure, and macroeconomic factors, resulting in a substantiated 'Buy', 'Sell', or 'Hold' rating."
+    ],
+    "tech": [
+      "DDM",
+      "FCFE",
+      "CAPM",
+      "DuPont Analysis",
+      "Relative Valuation"
+    ],
+    "image": "/images/projects/woolworths-company-evaluation.webp",
+    "links": {
+      "report": "https://drive.google.com/file/d/1XdkqF6VCu4pwOwCziIvkrxJ7vHPjFrST/view?usp=sharing"
+    },
+    "linkLabel": "View Report"
+  },
+  {
+    "slug": "equity-investment-portfolio-management",
+    "title": "Equity Investment & Portfolio Management",
+    "category": "finance",
+    "featured": false,
+    "date": "November 2023",
+    "summary": [
+      "Constructed two $1,000,000 equity portfolios: a passive portfolio replicating the index and an active portfolio built to outperform it.",
+      "The report explains the investment strategy behind each portfolio and evaluates performance in terms of absolute and relative return, risk, and attribution effects."
+    ],
+    "aim": "Construct and evaluate one passive and one active equity investment portfolio.",
+    "details": [
+      "Two $1,000,000 equity investment portfolios were created: one passive portfolio replicating the return of the index, and one active portfolio aiming to outperform it.",
+      "The report explains the investment strategy behind constructing the passive and active portfolios and evaluates the performance of each in terms of absolute and relative return, risk, and attribution effects to explain the differences in performance."
+    ],
+    "tech": [
+      "Portfolio Construction",
+      "Performance Attribution",
+      "Risk Analysis"
+    ],
+    "image": "/images/projects/equity-investment-portfolio-management.webp",
+    "links": {
+      "report": "https://drive.google.com/file/d/1UBDnfI57wD_8NYzbT9loF0wAyXo9MHH8/view?usp=sharing"
+    },
+    "linkLabel": "View Report"
+  },
+  {
+    "slug": "hp-inc-business-report",
+    "title": "HP Inc — Business Project Report",
+    "category": "finance",
+    "featured": false,
+    "date": "June 2023",
+    "summary": [
+      "Advisory report on the financial viability of HP's prospective smartphone project. Free-cash-flow analysis with estimated revenue shows a positive NPV, while a 25% revenue reduction turns NPV negative and pushes IRR below the cost of capital.",
+      "Market analysis highlights competitive pressure, brand loyalty, and macro shocks; risk analysis identifies losses beginning at 3% below projected revenue. A DEPEST review of economic, political, socio-cultural, demographic, and technological factors supports a recommendation to invest — with caution around the identified risks."
+    ],
+    "aim": "Advise HP Inc on the financial viability of a proposed smartphone project.",
+    "details": [
+      "HP Inc sought advice on the financial viability of the company's smartphone project. Analysis of free cash flow with estimated revenue shows a positive NPV, whereas a 25% reduction in revenue leads to a negative NPV and a considerable decrease in IRR, below the cost of capital.",
+      "Smartphone market insights highlight difficulties from unexpected factors like war and inflationary pressure, severe competition from major and emerging companies, and high brand loyalty in the smartphone market.",
+      "Risk analysis identified that the project starts to suffer a financial loss when revenue is 3% below the proposed amount. A DEPEST review of economic, political, socio-cultural, demographic, and technological factors informs management's consideration of the project's viability.",
+      "Following this evaluation, HP is recommended to invest in the project while considering the identified potential risks."
+    ],
+    "tech": [
+      "NPV",
+      "IRR",
+      "Free Cash Flow",
+      "DEPEST Analysis"
+    ],
+    "image": "/images/projects/hp-inc-business-report.webp",
+    "links": {
+      "report": "https://drive.google.com/drive/folders/1diAE24shp2bctbrE7UKGOY7wZaMcPaU2?usp=sharing"
+    },
+    "linkLabel": "View Report & Evaluations"
+  },
+  {
+    "slug": "telstra-analysis-report",
+    "title": "Telstra Group — Firm Analysis Report",
+    "category": "finance",
+    "featured": false,
+    "date": "June 2023",
+    "summary": [
+      "Comprehensive financial analysis of Telstra Group: assessed financial health over recent years, analysed bonds (credit spreads, future prices, predicted credit ratings), and conducted in-depth share analysis covering price movements, dividends, and investor returns.",
+      "Evaluated systematic risk against two competitors, examined payout policy — dividends, reinvestment, and share repurchases — and estimated the weighted average cost of capital (WACC) with competitor benchmarking for strategic insights."
+    ],
+    "aim": "Produce a firm analysis report on Telstra Group Limited analysing the company's finances.",
+    "details": [
+      "Led comprehensive financial analysis for a publicly traded company, meeting criteria including stock listing in Australia, dividend payments for over five years, and outstanding bonds and shares.",
+      "Assessed the company's financial health over recent years, supported by reputable business publications. Analysed bonds, estimating credit spreads and future prices, and predicted credit ratings.",
+      "Conducted in-depth share analysis — tracking stock price changes, evaluating dividend payments, and calculating investor returns. Evaluated systematic risk against two competitors, and examined payout policies including dividend distributions, reinvestment strategies, and share repurchases.",
+      "Assessed the company's capital structure, estimating the weighted average cost of capital (WACC) and comparing it against two competitors for strategic insights."
+    ],
+    "tech": [
+      "WACC",
+      "Credit Analysis",
+      "Equity Analysis",
+      "Payout Policy"
+    ],
+    "image": "/images/projects/telstra-analysis-report.webp",
+    "links": {
+      "report": "https://drive.google.com/file/d/1V4OIWVMmTv_JI70mpenM1_OLRMKgy79S/view?usp=sharing"
+    },
+    "linkLabel": "View Report"
+  }
+]

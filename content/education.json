@@ -1,0 +1,63 @@
+{
+    "education": [
+        {
+            "institution": "RMIT University, Australia",
+            "degree": "Bachelor of Software Engineering",
+            "period": "2020 – 2023"
+        }
+    ],
+    "certifications": [
+        {
+            "name": "The Web Developer Bootcamp",
+            "institution": "Colt Steele, Udemy",
+            "year": "March 2021"
+        },
+        {
+            "name": "Data Science & Machine Learning Complete",
+            "institution": "Coding Ninjas, India",
+            "year": "October 2020"
+        },
+        {
+            "name": "Data Structures & Algorithms with Python",
+            "institution": "Coding Ninjas, India",
+            "year": "December 2019"
+        },
+        {
+            "name": "Introduction to Python",
+            "institution": "Coding Ninjas, India",
+            "year": "September 2019"
+        },
+        {
+            "name": "Microsoft Office Specialist",
+            "institution": "Compudon, Microsoft",
+            "year": "May 2019"
+        }
+    ],
+    "awards": [
+        {
+            "name": "2× Winner of Excellence — On The Spot International Photography Contest",
+            "institution": "Shoots & Shoots Academy",
+            "year": "2017 – 18"
+        },
+        {
+            "name": "Invitation to Game Developers Summit 2017",
+            "institution": "Google",
+            "year": "2017 – 18"
+        },
+        {
+            "name": "Bronze Medalist — International Movie Making Competition",
+            "institution": "Global Virtual Classrooms (GVC)",
+            "year": "2017 – 18"
+        },
+        {
+            "name": "Winner — International Movie Making Competition",
+            "institution": "Tony Blair Foundation, Ireland",
+            "year": "2016 – 17"
+        },
+        {
+            "name": "Participant — A2oz Competition",
+            "institution": "Australian government and private institutions of Australia",
+            "year": "2015 – 16"
+        }
+    ]
+}

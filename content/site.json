@@ -1,0 +1,48 @@
+{
+    "name": "Adhiraj Jain",
+    "role": "Full-Stack Software Engineer",
+    "location": "Sydney, Australia",
+    "url": "https://adhirajjain.com",
+    "headline": "Hi, I'm Adhiraj.",
+    "statusLine": "Based in Sydney, Australia",
+    "lead": "I own products end to end at Uniware: cloud architecture, CI/CD, full-stack delivery and the AI workflows behind them.",
+    "roleNarrative": "Software engineer in Sydney building AWS cloud platforms and SaaS products end to end, and driving applied AI adoption through agentic workflows, LLM evaluation and team enablement.",
+    "resumePdf": "/Adhiraj-Jain-Resume.pdf",
+    "profiles": [
+        {
+            "network": "LinkedIn",
+            "username": "Adhiraj Jain",
+            "url": "https://www.linkedin.com/in/adhiraj-jain/"
+        },
+        {
+            "network": "GitHub",
+            "username": "Adhiraj-Jain",
+            "url": "https://github.com/Adhiraj-Jain"
+        },
+        {
+            "network": "Instagram",
+            "username": "itsadhirajjain",
+            "url": "https://www.instagram.com/itsadhirajjain/"
+        }
+    ],
+    "focusAreas": [
+        {
+            "title": "Agentic workflows",
+            "text": "Claude Code and AWS Bedrock with custom sub-agents across design, plan review, build, test, code review and release"
+        },
+        {
+            "title": "Applied AI",
+            "text": "LLM evaluation across Claude, GPT and Gemini, new workflow and integration exploration, company-wide Claude enablement. Exploring RAG, LangChain, LangGraph and MCP"
+        },
+        {
+            "title": "Cloud and secure delivery",
+            "text": "Single-tenant and multi-tenant SaaS on AWS, infrastructure as code, SAML 2.0 SSO, MFA, OAuth2, blue/green and linear rollouts"
+        },
+        {
+            "title": "Product engineering",
+            "text": "End-to-end SaaS product builds, from architecture to launch. React, TypeScript, Node, Spring Boot, Django, PostgreSQL"
+        }
+    ],
+    "photoIntro": "Landscapes and photowalks, one frame at a time.",
+    "tagline": "Software Engineer · Cloud · DevOps · Applied AI · Product"
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "company": "The RedbackBots — RMIT University",
+    "positions": [
+      {
+        "title": "Software Developer",
+        "period": "March 2023 – December 2023",
+        "location": "Melbourne, VIC, Australia",
+        "summary": "Implemented whistle detection using machine learning models for RoboCup SPL 2023 in Bordeaux, France, and developed robot behaviours for the team."
+      }
+    ]
+  },
+  {
+    "company": "RMIT Indian Club",
+    "positions": [
+      {
+        "title": "Public Relations Officer",
+        "period": "March 2023 – December 2023",
+        "location": "Melbourne, VIC, Australia",
+        "summary": "Organised club events and created strategies to increase student engagement."
+      }
+    ]
+  },
+  {
+    "company": "HackMelbourne",
+    "positions": [
+      {
+        "title": "Student Engagement Officer",
+        "period": "January 2022 – December 2022",
+        "location": "Melbourne, VIC, Australia",
+        "summary": "Organised events for HackMelbourne and implemented strategies to grow student engagement."
+      }
+    ]
+  },
+  {
+    "company": "RMIT University",
+    "positions": [
+      {
+        "title": "Peer Mentor",
+        "period": "March 2022 – June 2022",
+        "location": "Melbourne, VIC, Australia",
+        "summary": "Assisted students needing help in courses, empowering and guiding them to find answers for themselves."
+      }
+    ]
+  },
+  {
+    "company": "Club Hash",
+    "positions": [
+      {
+        "title": "President",
+        "period": "April 2018 – March 2019",
+        "location": "Delhi, India",
+        "summary": "Managed and organised tech-based inter-school competition events, leading a team across finance, logistics, and development."
+      }
+    ]
+  }
+]
