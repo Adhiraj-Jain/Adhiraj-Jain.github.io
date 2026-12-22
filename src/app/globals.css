@@ -134,18 +134,18 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 0}
 @media(max-width:800px){.ms{columns:2}}@media(max-width:500px){.ms{columns:1}}
 
 
- dialog#lb{position:fixed;inset:0;width:100vw;height:100vh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:rgba(3,4,8,.92);backdrop-filter:blur(10px);color:#fff;overflow:hidden}
+ dialog#lb{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:rgba(3,4,8,.92);backdrop-filter:blur(10px);color:#fff;overflow:hidden}
  dialog#lb[open]{display:grid;grid-template-columns:72px minmax(0,1fr) 72px;align-items:center;justify-items:center}
  dialog#lb::backdrop{background:transparent}
  #lb .lbc{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;width:100%;height:100%;padding:24px 0;min-width:0}
- #lb .lbc img,#lb .lbc svg{max-width:100%;max-height:calc(100vh - 110px);width:auto;height:auto;object-fit:contain;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.6);animation:lbin .25s}
+ #lb .lbc img,#lb .lbc svg{max-width:100%;max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);width:auto;height:auto;object-fit:contain;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.6);animation:lbin .25s}
  #lb .lbc svg{width:min(1000px,100%)}
  @keyframes lbin{from{opacity:0;transform:scale(.97)}}
  #lb .lbcap{font:500 13px var(--font-geist-mono),monospace;color:rgba(255,255,255,.8);text-align:center}
  #lb button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font-size:22px;cursor:pointer;transition:background .2s}
  #lb button:hover{background:rgba(255,255,255,.18)}
  #lb .lbx{position:absolute;top:18px;right:20px;font-size:16px}
- @media(max-width:700px){dialog#lb[open]{grid-template-columns:0 minmax(0,1fr) 0}#lb .lbn{position:absolute;bottom:18px;top:auto}#lb .lbp{left:18px}#lb .lbf{right:18px}}
+ @media(max-width:700px){dialog#lb[open]{grid-template-columns:minmax(0,1fr)}#lb .lbc{padding:70px 12px 84px}#lb .lbc img,#lb .lbc svg{max-height:calc(100vh - 200px);max-height:calc(100dvh - 200px)}#lb .lbn{position:absolute;bottom:18px;top:auto}#lb .lbp{left:18px}#lb .lbf{right:18px}}
  @media (prefers-reduced-motion:reduce){#lb .lbc img,#lb .lbc svg{animation:none}}
 .it ul,.cs ul,.pxb ul{list-style:disc}
 
